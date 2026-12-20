@@ -1,0 +1,16 @@
+# Atharva Dhumal — Developer Portfolio
+
+Software Developer | Full-Stack Development | AI | Robotics | Spatial Technologies
+
+- Email: atharvadhumal302@gmail.com
+- GitHub: https://github.com/codingdemon-Atharva
+- LinkedIn: https://www.linkedin.com/in/atharva-dhumal-830437314
+
+## Projects
+- Unveil (`/projects/unveil`) — Under Development. Privacy-focused healthcare Android app. Demo: https://youtu.be/wURG9vz8d04
+- BhuVista (`/projects/bhuvista`) — 3D geospatial visualization & property identification. Demo: https://youtu.be/peDoFCrwVSc
+- SafePaste (`/projects/safepaste`) — Published VS Code Extension. https://marketplace.visualstudio.com/items?itemName=safepaste.safepaste
+- AgroMedic (`/projects/agromedic`) — Published Android App on Google Play. https://play.google.com/store/apps/details?id=agromedic.myapp
+- Refund Assister (`/projects/refund-assister`) — Software & Full-Stack Development. Demo: https://youtu.be/I16_iQpHk0w
+- BNBEE (`/projects/bnbee`) — External Showcase. https://lnkd.in/p/daa96cJZ
+- AI-Powered Robotic Arm (`/projects/ai-powered-robotic-arm`) — Gesture-controlled robotic arm (OpenCV, MediaPipe, ESP32, Blynk).
